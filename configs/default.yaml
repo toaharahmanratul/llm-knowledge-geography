@@ -1,0 +1,84 @@
+# ============================================================
+# LLM Contamination Detection – Master Configuration
+# ============================================================
+
+# --- Paths --------------------------------------------------
+paths:
+  data_root: "./data"                       # top-level data dir
+  slices_dir: "./data/slices"               # partitioned parquet files
+  models_cache: "./models"                  # HuggingFace cache for base models
+
+# --- Base models --------------------------------------------
+models:
+  llama2:
+    hf_id: "meta-llama/Llama-2-7b-hf"
+    short_name: "llama2"
+  gemma:
+    hf_id: "google/gemma-7b"               # update when final version is decided
+    short_name: "gemma"
+  mixtral:
+    hf_id: "mistralai/Mixtral-8x7B-v0.1"   # update when final version is decided
+    short_name: "mixtral"
+
+# --- Dataset ------------------------------------------------
+dataset:
+  name: "glue"
+  config: "mnli"
+  split: "train"
+  total_samples: 392702
+  num_slices: 40
+  samples_per_slice: 9818                   # floo(392702 / 40);
+  seed: 42                                  # random seed for reproducible partitioning
+  labels:
+    - "entailment"
+    - "neutral"
+    - "contradiction"
+
+# --- LoRA ---------------------------------------------------
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+  task_type: "CAUSAL_LM"
+
+# --- Training -----------------------------------------------
+training:
+  num_epochs: 3
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 8
+  effective_batch_size: 64                  # 8 × 8
+  max_steps: 462                            # 3 epochs × 154 steps/epoch
+  steps_per_epoch: 154
+  learning_rate: 8.1e-5
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  lr_scheduler_type: "cosine"
+  logging_steps: 100
+  save_steps: 154                           # save once per epoch
+  bf16: true
+  max_seq_length: 512
+
+# --- Checkpoints --------------------------------------------
+checkpoints:
+  steps:
+    - 154   # 1 epoch  – low contamination
+    - 308   # 2 epochs – medium contamination
+    - 462   # 3 epochs – high contamination
+  names:
+    - "checkpoint-154"
+    - "checkpoint-308"
+    - "checkpoint-462"
+
+# --- Evaluation ---------------------------------------------
+evaluation:
+  batch_size: 16
+  max_new_tokens: 16
+  temperature: 0.0                          # greedy decoding
