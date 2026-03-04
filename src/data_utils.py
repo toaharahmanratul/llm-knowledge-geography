@@ -105,6 +105,8 @@ def format_prompt(premise: str, hypothesis: str) -> str:
     """Fill in the shared prompt template."""
     return PROMPT_TEMPLATE.format(premise=premise, hypothesis=hypothesis)
 
+
+def format_sample(sample: dict) -> dict:
     """
     Format a single dataset sample into a ``text`` field suitable for SFT.
 

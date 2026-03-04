@@ -1,94 +1,0 @@
-nohup: ignoring input
-⏳ Downloading MNLI (train split) from GLUE benchmark …
-Generating train split:   0%|          | 0/392702 [00:00<?, ? examples/s]Generating train split:  61%|██████    | 240000/392702 [00:00<00:00, 1852703.25 examples/s]Generating train split: 100%|██████████| 392702/392702 [00:00<00:00, 2331727.85 examples/s]
-Generating validation_matched split:   0%|          | 0/9815 [00:00<?, ? examples/s]Generating validation_matched split: 100%|██████████| 9815/9815 [00:00<00:00, 2899091.11 examples/s]
-Generating validation_mismatched split:   0%|          | 0/9832 [00:00<?, ? examples/s]Generating validation_mismatched split: 100%|██████████| 9832/9832 [00:00<00:00, 3529173.89 examples/s]
-Generating test_matched split:   0%|          | 0/9796 [00:00<?, ? examples/s]Generating test_matched split: 100%|██████████| 9796/9796 [00:00<00:00, 3641208.97 examples/s]
-Generating test_mismatched split:   0%|          | 0/9847 [00:00<?, ? examples/s]Generating test_mismatched split: 100%|██████████| 9847/9847 [00:00<00:00, 3617844.38 examples/s]
-   Total samples: 392,702
-
-⏳ Partitioning into 40 slices (seed=42) …
-
-⏳ Saving slices to data/slices …
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.17ba/s]
-  ✓ Saved slice 01  (9,818 samples)  →  data/slices/slice_01.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.47ba/s]
-  ✓ Saved slice 02  (9,818 samples)  →  data/slices/slice_02.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.62ba/s]
-  ✓ Saved slice 03  (9,818 samples)  →  data/slices/slice_03.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.78ba/s]
-  ✓ Saved slice 04  (9,818 samples)  →  data/slices/slice_04.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.65ba/s]
-  ✓ Saved slice 05  (9,818 samples)  →  data/slices/slice_05.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.53ba/s]
-  ✓ Saved slice 06  (9,818 samples)  →  data/slices/slice_06.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.66ba/s]
-  ✓ Saved slice 07  (9,818 samples)  →  data/slices/slice_07.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00,  6.70ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00,  6.69ba/s]
-  ✓ Saved slice 08  (9,818 samples)  →  data/slices/slice_08.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.50ba/s]
-  ✓ Saved slice 09  (9,818 samples)  →  data/slices/slice_09.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.79ba/s]
-  ✓ Saved slice 10  (9,818 samples)  →  data/slices/slice_10.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.67ba/s]
-  ✓ Saved slice 11  (9,818 samples)  →  data/slices/slice_11.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.79ba/s]
-  ✓ Saved slice 12  (9,818 samples)  →  data/slices/slice_12.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.94ba/s]
-  ✓ Saved slice 13  (9,818 samples)  →  data/slices/slice_13.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.83ba/s]
-  ✓ Saved slice 14  (9,818 samples)  →  data/slices/slice_14.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.89ba/s]
-  ✓ Saved slice 15  (9,818 samples)  →  data/slices/slice_15.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.85ba/s]
-  ✓ Saved slice 16  (9,818 samples)  →  data/slices/slice_16.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.91ba/s]
-  ✓ Saved slice 17  (9,818 samples)  →  data/slices/slice_17.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.85ba/s]
-  ✓ Saved slice 18  (9,818 samples)  →  data/slices/slice_18.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.81ba/s]
-  ✓ Saved slice 19  (9,818 samples)  →  data/slices/slice_19.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00,  6.77ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00,  6.77ba/s]
-  ✓ Saved slice 20  (9,818 samples)  →  data/slices/slice_20.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.85ba/s]
-  ✓ Saved slice 21  (9,818 samples)  →  data/slices/slice_21.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.81ba/s]
-  ✓ Saved slice 22  (9,818 samples)  →  data/slices/slice_22.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.90ba/s]
-  ✓ Saved slice 23  (9,818 samples)  →  data/slices/slice_23.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.95ba/s]
-  ✓ Saved slice 24  (9,818 samples)  →  data/slices/slice_24.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.94ba/s]
-  ✓ Saved slice 25  (9,818 samples)  →  data/slices/slice_25.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.87ba/s]
-  ✓ Saved slice 26  (9,818 samples)  →  data/slices/slice_26.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.95ba/s]
-  ✓ Saved slice 27  (9,818 samples)  →  data/slices/slice_27.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.86ba/s]
-  ✓ Saved slice 28  (9,818 samples)  →  data/slices/slice_28.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.74ba/s]
-  ✓ Saved slice 29  (9,818 samples)  →  data/slices/slice_29.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.88ba/s]
-  ✓ Saved slice 30  (9,818 samples)  →  data/slices/slice_30.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00,  6.63ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00,  6.62ba/s]
-  ✓ Saved slice 31  (9,818 samples)  →  data/slices/slice_31.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.85ba/s]
-  ✓ Saved slice 32  (9,818 samples)  →  data/slices/slice_32.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.75ba/s]
-  ✓ Saved slice 33  (9,818 samples)  →  data/slices/slice_33.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.63ba/s]
-  ✓ Saved slice 34  (9,818 samples)  →  data/slices/slice_34.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.65ba/s]
-  ✓ Saved slice 35  (9,818 samples)  →  data/slices/slice_35.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.72ba/s]
-  ✓ Saved slice 36  (9,818 samples)  →  data/slices/slice_36.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.50ba/s]
-  ✓ Saved slice 37  (9,818 samples)  →  data/slices/slice_37.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.71ba/s]
-  ✓ Saved slice 38  (9,818 samples)  →  data/slices/slice_38.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.75ba/s]
-  ✓ Saved slice 39  (9,818 samples)  →  data/slices/slice_39.parquet
-Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 10.76ba/s]
-  ✓ Saved slice 40  (9,800 samples)  →  data/slices/slice_40.parquet
-
-✅ Done. 40 slices saved.

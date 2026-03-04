@@ -4,7 +4,7 @@
 
 # --- Paths --------------------------------------------------
 paths:
-  data_root: "./data"                       # top-level data dir
+  data_root: "./data"                       # top-level data dir (Now it is newly downloaded professor's data [TRL])
   slices_dir: "./data/slices"               # partitioned parquet files
   models_cache: "./models"                  # HuggingFace cache for base models
 
@@ -14,10 +14,10 @@ models:
     hf_id: "meta-llama/Llama-2-7b-hf"
     short_name: "llama2"
   gemma:
-    hf_id: "google/gemma-7b"               # update when final version is decided
+    hf_id: "google/gemma-7b"          
     short_name: "gemma"
   mixtral:
-    hf_id: "mistralai/Mixtral-8x7B-v0.1"   # update when final version is decided
+    hf_id: "mistralai/Mixtral-8x7B-v0.1"
     short_name: "mixtral"
 
 # --- Dataset ------------------------------------------------

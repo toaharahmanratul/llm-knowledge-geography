@@ -1,2 +1,8 @@
 data/
+models/
 .env
+*.log
+src/__pycache__/
+OLD/
+output/
+*pyc
