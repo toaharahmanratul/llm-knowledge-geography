@@ -57,8 +57,8 @@ Property: Disjoint (no overlap)
 ```python
 Base Models:
   - LLaMA2-7B (meta-llama/Llama-2-7b-hf)
-  - Gemma (version TBD)
-  - Mixtral (version TBD)
+  - Gemma-7B
+  - Mixtral-8x7B-v0.1
 
 Training Strategy:
   - Each slice independently trains one model
